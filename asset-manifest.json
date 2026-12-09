@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/homework-front-main/static/css/main.0a20d32c.css",
+    "main.js": "/homework-front-main/static/js/main.1979285b.js",
+    "static/js/310.dd4bee13.chunk.js": "/homework-front-main/static/js/310.dd4bee13.chunk.js",
+    "index.html": "/homework-front-main/index.html",
+    "main.0a20d32c.css.map": "/homework-front-main/static/css/main.0a20d32c.css.map",
+    "main.1979285b.js.map": "/homework-front-main/static/js/main.1979285b.js.map",
+    "310.dd4bee13.chunk.js.map": "/homework-front-main/static/js/310.dd4bee13.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0a20d32c.css",
+    "static/js/main.1979285b.js"
+  ]
+}
